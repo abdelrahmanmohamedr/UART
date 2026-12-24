@@ -27,6 +27,7 @@
 ../tb/reference/UART_RX_golden_reference.v
 ../rtl/FIFO.v
 ../tb/reference/FIFO_golden_reference.v
+../rtl/baud_generator.v
 ../tb/FULL/UART_top_FULL_design.sv
 ../tb/FULL/UART_top_FULL_golden_reference.sv
 ../tb/TX/UART_top_TX_assertions.sv

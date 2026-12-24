@@ -20,6 +20,7 @@
 ../tb/reference/UART_TX_golden_reference.v
 ../rtl/FIFO.v
 ../tb/reference/FIFO_golden_reference.v
+../rtl/baud_generator.v
 ../tb/TX/UART_top_TX_design.sv
 ../tb/TX/UART_top_TX_golden_reference.sv
 ../tb/TX/UART_top_TX_assertions.sv
