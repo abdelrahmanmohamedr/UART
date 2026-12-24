@@ -1,0 +1,26 @@
+////////////////////////////////////////////////////////////////////////////////
+//Name: Abdelrahman Mohamed Ragab
+// Module-Name: TX_src_files.list
+// Paths are relative to the sim/ directory (run TX/RX/FULL .do scripts from there)
+////////////////////////////////////////////////////////////////////////////////
+
+../tb/TX/UART_top_TX_sequence_item.sv
+../tb/TX/UART_top_TX_MAIN_sequence.sv
+../tb/TX/UART_top_TX_NO_WRITE_READ_sequence.sv
+../tb/TX/UART_top_TX_sequencer.sv
+../tb/TX/UART_top_TX_coverage.sv
+../tb/TX/UART_top_TX_scoreboard.sv
+../tb/TX/UART_top_TX_monitor.sv
+../tb/TX/UART_top_TX_driver.sv
+../tb/TX/UART_top_TX_agent.sv
+../tb/TX/UART_top_TX_enviroment.sv
+../tb/TX/UART_top_TX_test.sv
+../tb/UART_interface.sv
+../rtl/UART_TX.v
+../tb/reference/UART_TX_golden_reference.v
+../rtl/FIFO.v
+../tb/reference/FIFO_golden_reference.v
+../tb/TX/UART_top_TX_design.sv
+../tb/TX/UART_top_TX_golden_reference.sv
+../tb/TX/UART_top_TX_assertions.sv
+../tb/TX/UART_top_TX.sv

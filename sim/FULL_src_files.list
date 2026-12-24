@@ -1,0 +1,34 @@
+////////////////////////////////////////////////////////////////////////////////
+//Name: Abdelrahman Mohamed Ragab
+// Module-Name: FULL_src_files.list
+// Paths are relative to the sim/ directory (run TX/RX/FULL .do scripts from there)
+////////////////////////////////////////////////////////////////////////////////
+
+../tb/TX/UART_top_TX_sequence_item.sv
+../tb/TX/UART_top_TX_MAIN_sequence.sv
+../tb/TX/UART_top_TX_NO_WRITE_sequence.sv
+../tb/TX/UART_top_TX_NO_READ_sequence.sv
+../tb/TX/UART_top_TX_NO_WRITE_READ_sequence.sv
+../tb/TX/UART_top_TX_sequencer.sv
+../tb/FULL/UART_top_FULL_coverage.sv
+../tb/FULL/UART_top_FULL_scoreboard.sv
+../tb/TX/UART_top_TX_monitor.sv
+../tb/RX/UART_top_RX_monitor.sv
+../tb/TX/UART_top_TX_driver.sv
+../tb/RX/UART_top_RX_driver.sv
+../tb/TX/UART_top_TX_agent.sv
+../tb/RX/UART_top_RX_agent.sv
+../tb/FULL/UART_top_FULL_enviroment.sv
+../tb/FULL/UART_top_FULL_test.sv
+../tb/UART_interface.sv
+../rtl/UART_TX.v
+../tb/reference/UART_TX_golden_reference.v
+../rtl/UART_RX.v
+../tb/reference/UART_RX_golden_reference.v
+../rtl/FIFO.v
+../tb/reference/FIFO_golden_reference.v
+../tb/FULL/UART_top_FULL_design.sv
+../tb/FULL/UART_top_FULL_golden_reference.sv
+../tb/TX/UART_top_TX_assertions.sv
+../tb/RX/UART_top_RX_assertions.sv
+../tb/FULL/UART_top_FULL.sv

@@ -1,0 +1,26 @@
+# ModelSim / QuestaSim
+work/
+**/work/
+*.wlf
+vsim.wlf
+transcript
+*.ucdb
+*.do.bak
+
+# VCS / Synopsys
+simv*
+csrc/
+ucli.key
+vc_hdrs.h
+*.lcs
+
+# Waveform dumps
+*.vcd
+*.fsdb
+
+# Generic EDA / editor artifacts
+*.log
+*.bak
+*.ini
+xsim.dir/
+*.jou
